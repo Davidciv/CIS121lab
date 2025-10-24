@@ -1,0 +1,13 @@
+'''
+Pierre David
+9/5/24
+
+This program will calculate the area of a circle with radius defined by the user.
+'''
+
+radius = float( int(input("Please enter the radius: "))
+
+area = 3.14159 * radius ** 2
+
+print(area)
+

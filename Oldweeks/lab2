@@ -1,0 +1,10 @@
+'''
+pierre david
+9/6/24
+This program will calaculate age in dog years.
+ '''
+ 
+int(input('human_age=7dog_years'))
+int(input('dog_age=1year_human'))
+ print("your age")
+
